@@ -1,10 +1,10 @@
 # HyprBindr
 
-Visual keybinding manager for Hyprland. Bind applications to keyboard shortcuts like changing keybinds in a video game settings menu.
+Visual keybinding manager for [Omarchy](https://github.com/omarchy/omarchy). Bind applications to keyboard shortcuts like changing keybinds in a video game settings menu.
 
 ![GTK4/Libadwaita](https://img.shields.io/badge/GTK4-Libadwaita-blue)
 ![Python](https://img.shields.io/badge/Python-3.10+-green)
-![Hyprland](https://img.shields.io/badge/Hyprland-compatible-purple)
+![Omarchy](https://img.shields.io/badge/Omarchy-Hyprland-purple)
 
 <!-- Screenshots go here -->
 
@@ -14,10 +14,12 @@ Visual keybinding manager for Hyprland. Bind applications to keyboard shortcuts 
 - **Bound Apps tab**: Shows only apps with custom keybinds
 - **Search**: Filter apps by name
 - **Conflict detection**: Warns if a keybind is already in use
-- **System shortcut awareness**: Knows about default Hyprland/Omarchy bindings
+- **System shortcut awareness**: Knows about Omarchy's default bindings
 - **Webapp support**: Add webapps with custom icons
 
 ## Installation
+
+Requires [Omarchy](https://github.com/omarchy/omarchy) (Arch Linux + Hyprland).
 
 ```bash
 git clone https://github.com/yourusername/hyprbindr.git
@@ -34,15 +36,12 @@ cp hyprbindr.desktop ~/.local/share/applications/
 
 ## Dependencies
 
+All included with Omarchy. If installing separately:
+
 - Python 3.10+
 - GTK4
 - libadwaita
 - PyGObject
-
-On Arch Linux:
-```bash
-sudo pacman -S python gtk4 libadwaita python-gobject
-```
 
 ## Usage
 
@@ -62,7 +61,7 @@ bindd = SUPER, T, Telegram, exec, omarchy-launch-or-focus ^org.telegram.desktop$
 ```
 
 Key points:
-- Uses `bindd` (with description) for menu system integration
+- Uses `bindd` (with description) so bindings show up in Omarchy's shortcut menu
 - Always `unbind` before `bindd` to prevent conflicts
 - Uses `omarchy-launch-or-focus` for proper window management
 - Never touches your existing Hyprland config
