@@ -6,7 +6,7 @@ Visual keybinding manager for [Omarchy](https://github.com/omarchy/omarchy). Bin
 ![Python](https://img.shields.io/badge/Python-3.10+-green)
 ![Omarchy](https://img.shields.io/badge/Omarchy-Hyprland-purple)
 
-<!-- Screenshots go here -->
+![HyprBindr](screenshot.png)
 
 ## Features
 
@@ -22,7 +22,7 @@ Visual keybinding manager for [Omarchy](https://github.com/omarchy/omarchy). Bin
 Requires [Omarchy](https://github.com/omarchy/omarchy) (Arch Linux + Hyprland).
 
 ```bash
-git clone https://github.com/yourusername/hyprbindr.git
+git clone https://github.com/remigius-labs/hyprbindr.git
 cd hyprbindr
 ./install.sh
 ```
@@ -70,7 +70,6 @@ Key points:
 
 - `hyprbindr.py` - Main application
 - `hyprbindr.desktop` - Desktop entry
-- `wow-theme.css` - Optional WoW-inspired theme
 - `install.sh` - Installation script
 
 ## License

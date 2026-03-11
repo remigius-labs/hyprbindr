@@ -168,13 +168,11 @@ class BindingsManager:
         has_section = False
         has_unbind = False
         in_managed_section = False
-        managed_markers = {CONFIG_MARKER, "## Config Cooker"}
-
         for line in lines:
             stripped = line.strip()
 
             # Track if we're in a managed section
-            if stripped in managed_markers:
+            if stripped == CONFIG_MARKER:
                 in_managed_section = True
                 # Use the new marker, skip old ones
                 if stripped == CONFIG_MARKER:
@@ -247,12 +245,10 @@ class BindingsManager:
         lines = content.split('\n')
         new_lines = []
         in_managed_section = False
-        managed_markers = {CONFIG_MARKER, "## Config Cooker"}
-
         for line in lines:
             stripped = line.strip()
 
-            if stripped in managed_markers:
+            if stripped == CONFIG_MARKER:
                 in_managed_section = True
                 new_lines.append(line)
                 continue
