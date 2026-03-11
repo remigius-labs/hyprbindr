@@ -24,14 +24,8 @@ Requires [Omarchy](https://github.com/omarchy/omarchy) (Arch Linux + Hyprland).
 ```bash
 git clone https://github.com/remigius-labs/hyprbindr.git
 cd hyprbindr
-./install.sh
-```
-
-Or manually:
-```bash
 chmod +x hyprbindr.py
 ln -s $(pwd)/hyprbindr.py ~/.local/bin/hyprbindr
-cp hyprbindr.desktop ~/.local/share/applications/
 ```
 
 ## Dependencies
@@ -65,12 +59,6 @@ Key points:
 - Always `unbind` before `bindd` to prevent conflicts
 - Uses `omarchy-launch-or-focus` for proper window management
 - Never touches your existing Hyprland config
-
-## Files
-
-- `hyprbindr.py` - Main application
-- `hyprbindr.desktop` - Desktop entry
-- `install.sh` - Installation script
 
 ## License
 
